@@ -63,9 +63,9 @@ Welcome to my corner of the internet! I'm a professional footballer from Uganda 
 
 ## 📫 Let's Connect
 
-- 🌐 Website: Coming soon
-- 💼 LinkedIn: Coming soon
+- 💼 LinkedIn: https://www.linkedin.com/in/cyril-ejoku
 - ✉️ Email: bwebvisions@gmail.com
+- 🌐 Website: Coming soon
 
 ---
 
