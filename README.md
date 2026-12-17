@@ -65,7 +65,7 @@ Welcome to my corner of the internet! I'm a professional footballer from Uganda 
 
 - 🌐 Website: Coming soon
 - 💼 LinkedIn: Coming soon
-- ✉️ Email: breeniebent@gmail.com
+- ✉️ Email: bwebvisions@gmail.com
 
 ---
 
