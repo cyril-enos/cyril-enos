@@ -29,6 +29,7 @@ Welcome to my corner of the internet! I'm a professional footballer from Uganda 
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 
 ---
 
