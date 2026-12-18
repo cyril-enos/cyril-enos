@@ -1,6 +1,6 @@
-# 👋🏾 Hey there, I'm Cyril Ejoku (aka BreenieB)
+# 👋🏾 Hey there, I'm Cyril Ejoku
 
-## 💻 Fullstack Web Developer | 🎯 Vision-Driven Creative | ⚽ Professional Footballer 
+## 💻 Fullstack Web Developer | 🎯 Data Analyst | ⚽ Professional Footballer 
 
 Welcome to my corner of the internet! I'm a professional footballer from Uganda who's also deeply passionate about building impactful, beautiful digital experiences. From the football pitch to the world of code, I'm on a journey to blend creativity, discipline, and purpose.
 
@@ -8,9 +8,9 @@ Welcome to my corner of the internet! I'm a professional footballer from Uganda 
 
 ## 🌍 Who I Am
 
-- 🧠 Self-taught fullstack developer with a growing portfolio
+- 🧠 Self-taught data analyst & fullstack web developer with a growing portfolio
 - 👨🏾‍💻 Founder of **BWV (Breenie Web Visions)** — where imagination becomes reality on the web
-- 💬 Polyglot in the making: fluent in English, Spanish, Luganda,  and more on the way
+- 💬 Polyglot in the making: fluent in English, Spanish, Swahili, French,  and more on the way
 - 🛐 Grounded in faith, purpose, and a Kingdom-first mindset
 - 🏟️ Dreaming and training to play for **FC Barcelona** — it’s not just a goal, it’s prophecy ✨
 
@@ -35,7 +35,7 @@ Welcome to my corner of the internet! I'm a professional footballer from Uganda 
 
 ## 🛠️ Currently Working On
 
-- 🚀 Building fullstack projects to sharpen skills and serve real clients
+- 🚀 Building data analysis-driven apps & fullstack projects to sharpen skills; serve real clients
 - 📦 Creating clean, responsive, mobile-first web solutions with passion
 - 🌐 Developing a personal portfolio to showcase code
 
